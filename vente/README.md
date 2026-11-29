@@ -48,12 +48,12 @@ L'extension ne retient que ce que tu **affiches** (le site interdit les lectures
 
 ## 📥 Installation
 
-Télécharge le fichier qui correspond à ton navigateur dans le dossier [`telechargements/`](telechargements/) de ce dossier `vente/` (le numéro dans le nom est la version) :
+Télécharge le fichier qui correspond à ton navigateur dans le dossier [`telechargements/`](telechargements/) (le numéro dans le nom est la version) :
 
 | Navigateur | Fichier |
 |---|---|
-| Chrome, Brave, Edge | `wikimasters-vente-2.0.0-chrome-brave-edge.zip` |
-| Firefox | `wikimasters-vente-2.0.0-firefox.zip` |
+| Chrome, Brave, Edge | `wikimasters-vente-2.0.1-chrome-brave-edge.zip` |
+| Firefox | `wikimasters-vente-2.0.1-firefox.zip` |
 
 
 ### Chrome / Brave / Edge
@@ -76,6 +76,7 @@ Télécharge le fichier qui correspond à ton navigateur dans le dossier [`telec
 **Firefox** : recharge le nouveau zip depuis `about:debugging`.
 
 ## 🆕 Nouveautés
+- **2.0.1** : correction, les prix des cartes **communes** et **peu communes** sont enfin relevés. Le site écrit « Prix moyen · Commun » (sans e) et l'extension cherchait « Commune », donc elle ignorait ces cartes.
 - **2.0.0** : l'extension est coupée en deux. Celle-ci garde le panneau Vente, les cartes vendues, les pastilles de prix et les flèches ‹ ›. Tout l'affichage des notifications part dans la nouvelle extension **WikiMasters Notifications** (à installer à part). Les « Carte vendue » sont toujours lues ici pour remplir l'onglet « Cartes vendues ».
 - **1.7.1** : bouton ✕ au bout de chaque ligne du panneau Vente pour retirer une carte de la liste à la main. « ↩ Tout remettre » (sous les filtres) les fait revenir. Rien ne change sur le site.
 - **1.7.0** : un clic sur une carte dans le panneau Vente ouvre sa fiche dans ta Collection (recherche par son nom si elle n'est pas sur la page) et fait clignoter le bouton « Mettre aux enchères ». C'est toi qui cliques dessus : l'extension ne met jamais rien en vente à ta place.

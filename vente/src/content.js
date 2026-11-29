@@ -12,6 +12,9 @@
   const RARITY_NAMES = { C: 'Commune', PC: 'Peu commune', R: 'Rare', SR: 'Super rare', UR: 'Ultra rare', L: 'Légendaire' };
   const RARITY_BY_NAME = {};
   for (const [k, v] of Object.entries(RARITY_NAMES)) RARITY_BY_NAME[v.toLowerCase()] = k;
+  // le site écrit « Prix moyen · Commun » et « Peu commun » (au masculin) dans l'onglet Marché
+  RARITY_BY_NAME.commun = 'C';
+  RARITY_BY_NAME['peu commun'] = 'PC';
   const DAY = 24 * 3600 * 1000;
 
   // ---------- mémoire ----------

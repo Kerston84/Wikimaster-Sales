@@ -12,7 +12,7 @@ Deux extensions de navigateur **non officielles, non affiliées à WikiMasters**
 
 | Extension | Ce qu'elle fait | Chrome, Brave, Edge | Firefox |
 |---|---|---|---|
-| 💰 **WikiMasters Vente** 2.0.0 | Panneau des prix et des priorités de vente, onglet « Cartes vendues », pastilles de prix sur les cartes, flèches ‹ › dans la fiche d'une carte | [`wikimasters-vente-2.0.0-chrome-brave-edge.zip`](vente/telechargements/wikimasters-vente-2.0.0-chrome-brave-edge.zip) | [`wikimasters-vente-2.0.0-firefox.zip`](vente/telechargements/wikimasters-vente-2.0.0-firefox.zip) |
+| 💰 **WikiMasters Vente** 2.0.1 | Panneau des prix et des priorités de vente, onglet « Cartes vendues », pastilles de prix sur les cartes, flèches ‹ › dans la fiche d'une carte | [`wikimasters-vente-2.0.1-chrome-brave-edge.zip`](vente/telechargements/wikimasters-vente-2.0.1-chrome-brave-edge.zip) | [`wikimasters-vente-2.0.1-firefox.zip`](vente/telechargements/wikimasters-vente-2.0.1-firefox.zip) |
 | 🔔 **WikiMasters Notifications** 1.0.0 | Cloche plus claire : filtres par type, couleurs, enchères terminées grisées, « 👁 Vue », « Supprimer les notifs cliquées » | [`wikimasters-notifications-1.0.0-chrome-brave-edge.zip`](notifications/telechargements/wikimasters-notifications-1.0.0-chrome-brave-edge.zip) | [`wikimasters-notifications-1.0.0-firefox.zip`](notifications/telechargements/wikimasters-notifications-1.0.0-firefox.zip) |
 
 Sur la page d'un zip, clique sur **« Download raw file »** (la flèche ⬇ à droite) pour le télécharger.
