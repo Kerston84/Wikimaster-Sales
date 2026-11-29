@@ -34,12 +34,12 @@ Fonctionne sur **Chrome, Brave, Edge** et **Firefox**. Elle marche seule ou avec
 
 ## 📥 Installation
 
-Télécharge le fichier qui correspond à ton navigateur dans le dossier [`telechargements/`](telechargements/) de ce dossier `notifications/` (le numéro dans le nom est la version) :
+Télécharge le fichier qui correspond à ton navigateur dans le dossier [`telechargements/`](telechargements/) de ce dossier `notifications/` (le numéro dans le nom est la version). Clique sur le nom : le téléchargement démarre tout de suite, sans compte GitHub :
 
 | Navigateur | Fichier |
 |---|---|
-| Chrome, Brave, Edge | `wikimasters-notifications-1.0.0-chrome-brave-edge.zip` |
-| Firefox | `wikimasters-notifications-1.0.0-firefox.zip` |
+| Chrome, Brave, Edge | [`wikimasters-notifications-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/notifications/telechargements/wikimasters-notifications-1.0.0-chrome-brave-edge.zip) |
+| Firefox | [`wikimasters-notifications-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/notifications/telechargements/wikimasters-notifications-1.0.0-firefox.zip) |
 
 ### Chrome / Brave / Edge
 1. Clic droit sur le zip → **« Extraire tout »**. Range le dossier dans un endroit où tu ne le supprimeras pas (par ex. *Documents*).

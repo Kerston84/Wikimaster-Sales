@@ -12,10 +12,10 @@ Deux extensions de navigateur **non officielles, non affiliées à WikiMasters**
 
 | Extension | Ce qu'elle fait | Chrome, Brave, Edge | Firefox |
 |---|---|---|---|
-| 💰 **WikiMasters Vente** 2.0.1 | Panneau des prix et des priorités de vente, onglet « Cartes vendues », pastilles de prix sur les cartes, flèches ‹ › dans la fiche d'une carte | [`wikimasters-vente-2.0.1-chrome-brave-edge.zip`](vente/telechargements/wikimasters-vente-2.0.1-chrome-brave-edge.zip) | [`wikimasters-vente-2.0.1-firefox.zip`](vente/telechargements/wikimasters-vente-2.0.1-firefox.zip) |
-| 🔔 **WikiMasters Notifications** 1.0.0 | Cloche plus claire : filtres par type, couleurs, enchères terminées grisées, « 👁 Vue », « Supprimer les notifs cliquées » | [`wikimasters-notifications-1.0.0-chrome-brave-edge.zip`](notifications/telechargements/wikimasters-notifications-1.0.0-chrome-brave-edge.zip) | [`wikimasters-notifications-1.0.0-firefox.zip`](notifications/telechargements/wikimasters-notifications-1.0.0-firefox.zip) |
+| 💰 **WikiMasters Vente** 2.0.1 | Panneau des prix et des priorités de vente, onglet « Cartes vendues », pastilles de prix sur les cartes, flèches ‹ › dans la fiche d'une carte | [`wikimasters-vente-2.0.1-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/vente/telechargements/wikimasters-vente-2.0.1-chrome-brave-edge.zip) | [`wikimasters-vente-2.0.1-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/vente/telechargements/wikimasters-vente-2.0.1-firefox.zip) |
+| 🔔 **WikiMasters Notifications** 1.0.0 | Cloche plus claire : filtres par type, couleurs, enchères terminées grisées, « 👁 Vue », « Supprimer les notifs cliquées » | [`wikimasters-notifications-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/notifications/telechargements/wikimasters-notifications-1.0.0-chrome-brave-edge.zip) | [`wikimasters-notifications-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/notifications/telechargements/wikimasters-notifications-1.0.0-firefox.zip) |
 
-Sur la page d'un zip, clique sur **« Download raw file »** (la flèche ⬇ à droite) pour le télécharger.
+Clique sur le nom du zip : le téléchargement démarre tout de suite (pas besoin de compte GitHub).
 
 Le détail de chaque extension (fonctions, installation pas à pas, nouveautés) est dans son dossier :
 - [`vente/`](vente/) → [README de WikiMasters Vente](vente/README.md)

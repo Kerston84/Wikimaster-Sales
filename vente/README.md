@@ -48,12 +48,12 @@ L'extension ne retient que ce que tu **affiches** (le site interdit les lectures
 
 ## 📥 Installation
 
-Télécharge le fichier qui correspond à ton navigateur dans le dossier [`telechargements/`](telechargements/) (le numéro dans le nom est la version) :
+Télécharge le fichier qui correspond à ton navigateur dans le dossier [`telechargements/`](telechargements/) (le numéro dans le nom est la version). Clique sur le nom : le téléchargement démarre tout de suite, sans compte GitHub :
 
 | Navigateur | Fichier |
 |---|---|
-| Chrome, Brave, Edge | `wikimasters-vente-2.0.1-chrome-brave-edge.zip` |
-| Firefox | `wikimasters-vente-2.0.1-firefox.zip` |
+| Chrome, Brave, Edge | [`wikimasters-vente-2.0.1-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/vente/telechargements/wikimasters-vente-2.0.1-chrome-brave-edge.zip) |
+| Firefox | [`wikimasters-vente-2.0.1-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/vente/telechargements/wikimasters-vente-2.0.1-firefox.zip) |
 
 
 ### Chrome / Brave / Edge
