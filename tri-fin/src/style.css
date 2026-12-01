@@ -1,0 +1,18 @@
+/* barre commune au-dessus des cartes du Marché (partagée par les extensions WikiMasters) */
+.wmx-mbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 14px; padding: 8px 12px;
+  background: #18181b; color: #e4e4e7; border: 1px solid #3f3f46; border-radius: 12px; font: 13px/1.4 system-ui, sans-serif;
+}
+.wmx-mtag { color: #a1a1aa; font-size: 12px; }
+.wmx-btn { background: #27272a; color: #e4e4e7; border: 1px solid #3f3f46; border-radius: 8px; padding: 5px 10px; font: inherit; cursor: pointer; white-space: nowrap; }
+.wmx-btn:hover { border-color: #71717a; }
+.wmx-btn.wmx-on { border-color: #fbbf24; color: #fde68a; }
+.wmx-input { background: #09090b; color: #e4e4e7; border: 1px solid #3f3f46; border-radius: 8px; padding: 4px 8px; font: inherit; }
+.wmx-check { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
+.wmx-dim { color: #a1a1aa; font-size: 12px; }
+
+/* encadré sur la page vide de « Fin imminente » */
+.wmt-hint {
+  margin: 12px auto; max-width: 640px; padding: 10px 14px; border: 1px solid #f59e0b; border-radius: 10px;
+  background: rgba(245,158,11,.1); color: #fde68a; font: 13px/1.45 system-ui, sans-serif;
+}

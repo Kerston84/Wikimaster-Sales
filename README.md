@@ -1,8 +1,8 @@
-# 🃏 Extensions WikiMasters (Vente + Notifications)
+# 🃏 Extensions WikiMasters
 
-Deux extensions de navigateur **non officielles, non affiliées à WikiMasters**, pour [WikiMasters](https://www.wiki-masters.com). Elles fonctionnent sur **Chrome, Brave, Edge** et **Firefox**. Tu peux installer les deux, ou une seule : elles marchent chacune de leur côté.
+Des extensions de navigateur **non officielles, non affiliées à WikiMasters**, pour [WikiMasters](https://www.wiki-masters.com). Elles fonctionnent sur **Chrome, Brave, Edge** et **Firefox**. Installe seulement celles qui t'intéressent : elles marchent chacune de leur côté.
 
-> Les deux extensions **lisent seulement les pages que tu ouvres** et changent l'affichage chez toi. Elles n'envoient aucune requête aux serveurs du jeu, ne cliquent jamais à ta place et ne font aucune action sur ton compte.
+> Les extensions **lisent seulement les pages que tu ouvres** et changent l'affichage chez toi. Elles n'envoient aucune requête aux serveurs du jeu, ne cliquent jamais à ta place et ne font aucune action sur ton compte.
 
 👤 Créées par **Le Vagicien**.
 
@@ -14,12 +14,18 @@ Deux extensions de navigateur **non officielles, non affiliées à WikiMasters**
 |---|---|---|---|
 | 💰 **WikiMasters Vente** 2.0.1 | Panneau des prix et des priorités de vente, onglet « Cartes vendues », pastilles de prix sur les cartes, flèches ‹ › dans la fiche d'une carte | [`wikimasters-vente-2.0.1-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/vente/telechargements/wikimasters-vente-2.0.1-chrome-brave-edge.zip) | [`wikimasters-vente-2.0.1-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/vente/telechargements/wikimasters-vente-2.0.1-firefox.zip) |
 | 🔔 **WikiMasters Notifications** 1.0.0 | Cloche plus claire : filtres par type, couleurs, enchères terminées grisées, « 👁 Vue », « Supprimer les notifs cliquées » | [`wikimasters-notifications-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/notifications/telechargements/wikimasters-notifications-1.0.0-chrome-brave-edge.zip) | [`wikimasters-notifications-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/notifications/telechargements/wikimasters-notifications-1.0.0-firefox.zip) |
+| ⏱ **WikiMasters Tri par fin** 1.0.0 | Bouton « Trier par fin » sur le Marché (remplace le tri « Fin imminente » du site, qui affiche souvent une page vide) | [`wikimasters-tri-fin-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/tri-fin/telechargements/wikimasters-tri-fin-1.0.0-chrome-brave-edge.zip) | [`wikimasters-tri-fin-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/tri-fin/telechargements/wikimasters-tri-fin-1.0.0-firefox.zip) |
+| 🏷 **WikiMasters Bonnes affaires** 1.0.0 | Étiquette « moy. 120 W » sous les cartes du Marché : verte si la mise est sous le prix moyen relevé | [`wikimasters-bonnes-affaires-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/bonnes-affaires/telechargements/wikimasters-bonnes-affaires-1.0.0-chrome-brave-edge.zip) | [`wikimasters-bonnes-affaires-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/bonnes-affaires/telechargements/wikimasters-bonnes-affaires-1.0.0-firefox.zip) |
+| 🔎 **WikiMasters Filtres du marché** 1.0.0 | « Cacher mes ventes » et « Prix max » sur le Marché | [`wikimasters-filtres-marche-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/filtres-marche/telechargements/wikimasters-filtres-marche-1.0.0-chrome-brave-edge.zip) | [`wikimasters-filtres-marche-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/filtres-marche/telechargements/wikimasters-filtres-marche-1.0.0-firefox.zip) |
 
 Clique sur le nom du zip : le téléchargement démarre tout de suite (pas besoin de compte GitHub).
 
 Le détail de chaque extension (fonctions, installation pas à pas, nouveautés) est dans son dossier :
 - [`vente/`](vente/) → [README de WikiMasters Vente](vente/README.md)
 - [`notifications/`](notifications/) → [README de WikiMasters Notifications](notifications/README.md)
+- [`tri-fin/`](tri-fin/) → [README de WikiMasters Tri par fin](tri-fin/README.md)
+- [`bonnes-affaires/`](bonnes-affaires/) → [README de WikiMasters Bonnes affaires](bonnes-affaires/README.md)
+- [`filtres-marche/`](filtres-marche/) → [README de WikiMasters Filtres du marché](filtres-marche/README.md)
 
 ## 🧩 Installer (résumé)
 
@@ -36,4 +42,4 @@ Jusqu'à la version 1.7.1, Vente faisait aussi les notifications. Depuis la 2.0.
 ---
 
 ## 🛠 Pour les développeurs
-Chaque dossier a son propre `build.py` : `python3 vente/build.py` et `python3 notifications/build.py` fabriquent les zips dans le dossier `telechargements/` de chaque extension (version dans le nom).
+Chaque dossier a son propre `build.py` (par ex. `python3 vente/build.py`) qui fabrique les zips dans le dossier `telechargements/` de chaque extension (version dans le nom).
