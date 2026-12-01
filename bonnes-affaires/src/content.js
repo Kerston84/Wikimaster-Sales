@@ -92,11 +92,25 @@
     if (bar.children.length <= 1) bar.remove();
   }
 
+  // ---------- réglage : cacher les cartes dont la mise dépasse la moyenne ----------
+  const SKEY = 'wmb-settings';
+  let settings = { hideAbove: false };
+  const readySettings = ext.storage.local.get(SKEY).then((r) => { settings = { hideAbove: false, ...(r[SKEY] || {}) }; });
+  ext.storage.onChanged.addListener((ch, area) => {
+    if ((area && area !== 'local') || !ch[SKEY]) return;
+    settings = { hideAbove: false, ...(ch[SKEY].newValue || {}) };
+    schedule();
+  });
+  function setHide(v) {
+    settings.hideAbove = v;
+    try { ext.storage.local.set({ [SKEY]: settings }); } catch (e) { /* recharger la page */ }
+    schedule();
+  }
   // ---------- mémoire : prix moyens relevés  { "Titre|R": { p, lo, hi, n, at } } ----------
   const KEY = 'wmb-prices';
   let prices = {};
   let saveTimer = null, ownWrites = 0;
-  const ready = ext.storage.local.get(KEY).then((r) => { prices = r[KEY] || {}; });
+  const ready = Promise.all([ext.storage.local.get(KEY).then((r) => { prices = r[KEY] || {}; }), readySettings]);
   ext.storage.onChanged.addListener((ch, area) => {
     if (area && area !== 'local') return;
     if (!ch[KEY]) return;
@@ -169,9 +183,43 @@
     if (pill.title !== tip) pill.title = tip;
   }
 
+  function controls(bar) {
+    let box = bar.querySelector('.wmb-ctrl');
+    if (box) return box;
+    box = el('span', 'wmb-ctrl');
+    const lab = el('label', 'wmx-check');
+    lab.title = 'Cache les cartes dont la mise est plus chère que le prix moyen relevé. Les cartes dont tu n\'as pas encore relevé le prix restent affichées. (WikiMasters Bonnes affaires, non officiel)';
+    const box2 = el('input', 'wmb-hide'); box2.type = 'checkbox';
+    box2.addEventListener('change', () => setHide(box2.checked));
+    lab.append(box2, document.createTextNode('Cacher au-dessus de la moyenne'));
+    box.append(lab, el('span', 'wmx-dim wmb-info'));
+    bar.appendChild(box);
+    return box;
+  }
+
   function run() {
     readCardPrices();
-    for (const t of marketTiles()) dealPill(t);
+    const main = document.querySelector('main');
+    const tiles = marketTiles();
+    const grid = tiles.length ? tiles[0].wrap.parentElement : null;
+    if (!grid || grid === main) { leaveBar('wmb-ctrl'); return; }
+    let known = 0, hidden = 0;
+    for (const t of tiles) {
+      dealPill(t);
+      const pr = t.title && t.r ? prices[t.title + '|' + t.r] : null;
+      if (pr && pr.p) known++;
+      const hide = !!(settings.hideAbove && pr && pr.p && t.bid != null && t.bid > pr.p);
+      if (hide) hidden++;
+      // on ne touche à « display » que pour nos propres masquages (l'extension Filtres cache aussi des cartes)
+      if (hide) { if (t.wrap.style.display !== 'none') { t.wrap.style.display = 'none'; t.wrap.dataset.wmbHidden = '1'; } }
+      else if (t.wrap.dataset.wmbHidden) { delete t.wrap.dataset.wmbHidden; t.wrap.style.display = ''; }
+    }
+    const box = controls(sharedBar(grid));
+    const cb = box.querySelector('.wmb-hide'); if (cb.checked !== !!settings.hideAbove) cb.checked = !!settings.hideAbove;
+    const info = box.querySelector('.wmb-info');
+    const txt = (known ? `prix connu pour ${known} carte(s) sur ${tiles.length}` : 'aucun prix connu sur cette page : ouvre l\'onglet « Marché » de tes cartes, ou importe ta sauvegarde Vente (réglages)')
+      + (hidden ? ` · ${hidden} cachée(s)` : '');
+    if (info.textContent !== txt) info.textContent = txt;
   }
 
   // ---------- boucle principale ----------

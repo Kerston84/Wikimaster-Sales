@@ -11,7 +11,7 @@ ROOT = Path(__file__).parent
 SRC = ROOT / 'src'
 DIST = ROOT / 'dist'
 SLUG = 'wikimasters-bonnes-affaires'
-VERSION = '1.0.0'
+VERSION = '1.1.0'
 
 base = {
     'manifest_version': 3,

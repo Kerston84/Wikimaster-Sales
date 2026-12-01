@@ -18,3 +18,4 @@
 }
 .wmb-good { background: rgba(34,197,94,.18); border-color: #22c55e; color: #86efac; }
 .wmb-high { background: rgba(248,113,113,.12); border-color: #f87171; color: #fca5a5; }
+.wmb-ctrl { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }

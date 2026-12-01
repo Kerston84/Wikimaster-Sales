@@ -18,8 +18,8 @@ Télécharge le zip qui correspond à ton navigateur dans le dossier `telecharge
 
 | Navigateur | Fichier |
 |---|---|
-| Chrome, Brave, Edge | [`wikimasters-filtres-marche-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/filtres-marche/telechargements/wikimasters-filtres-marche-1.0.0-chrome-brave-edge.zip) |
-| Firefox | [`wikimasters-filtres-marche-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/filtres-marche/telechargements/wikimasters-filtres-marche-1.0.0-firefox.zip) |
+| Chrome, Brave, Edge | [`wikimasters-filtres-marche-1.0.1-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/filtres-marche/telechargements/wikimasters-filtres-marche-1.0.1-chrome-brave-edge.zip) |
+| Firefox | [`wikimasters-filtres-marche-1.0.1-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/filtres-marche/telechargements/wikimasters-filtres-marche-1.0.1-firefox.zip) |
 
 ### Chrome / Brave / Edge
 1. Clic droit sur le zip → **« Extraire tout »**. Range le dossier dans un endroit où tu ne le supprimeras pas (par ex. *Documents*).
@@ -41,6 +41,7 @@ Télécharge le zip qui correspond à ton navigateur dans le dossier `telecharge
 **Firefox** : recharge le nouveau zip depuis `about:debugging`.
 
 ## 🆕 Nouveautés
+- **1.0.1** : marche avec la case « Cacher au-dessus de la moyenne » de Bonnes affaires sans réafficher ses cartes.
 - **1.0.0** : première version.
 
 ## 🛠 Pour les développeurs

@@ -13,6 +13,7 @@ Extension de navigateur **non officielle, non affiliée à WikiMasters**, pour [
    - grise : la mise est proche de la moyenne ;
    - **rouge** : la mise est plus de 20 % au-dessus.
    Passe la souris dessus pour voir l'écart exact et la date du relevé.
+3. **Cacher au-dessus de la moyenne** : case à cocher dans la barre au-dessus des cartes du Marché. Elle cache chez toi les cartes dont la mise est plus chère que le prix moyen relevé. Les cartes dont le prix n'est pas encore connu restent affichées. La barre indique combien de cartes de la page ont un prix connu.
 
 ### Récupérer les prix de WikiMasters Vente
 Chaque extension a sa propre mémoire : celle-ci ne peut pas lire directement les prix de **WikiMasters Vente**. Pour les récupérer d'un coup : réglages de Vente → **Exporter**, puis réglages de Bonnes affaires → **Importer…** et choisis le fichier.
@@ -23,8 +24,8 @@ Télécharge le zip qui correspond à ton navigateur dans le dossier `telecharge
 
 | Navigateur | Fichier |
 |---|---|
-| Chrome, Brave, Edge | [`wikimasters-bonnes-affaires-1.0.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/bonnes-affaires/telechargements/wikimasters-bonnes-affaires-1.0.0-chrome-brave-edge.zip) |
-| Firefox | [`wikimasters-bonnes-affaires-1.0.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/bonnes-affaires/telechargements/wikimasters-bonnes-affaires-1.0.0-firefox.zip) |
+| Chrome, Brave, Edge | [`wikimasters-bonnes-affaires-1.1.0-chrome-brave-edge.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/bonnes-affaires/telechargements/wikimasters-bonnes-affaires-1.1.0-chrome-brave-edge.zip) |
+| Firefox | [`wikimasters-bonnes-affaires-1.1.0-firefox.zip`](https://github.com/Kerston84/Wikimaster-Sales/raw/main/bonnes-affaires/telechargements/wikimasters-bonnes-affaires-1.1.0-firefox.zip) |
 
 ### Chrome / Brave / Edge
 1. Clic droit sur le zip → **« Extraire tout »**. Range le dossier dans un endroit où tu ne le supprimeras pas (par ex. *Documents*).
@@ -46,6 +47,7 @@ Télécharge le zip qui correspond à ton navigateur dans le dossier `telecharge
 **Firefox** : recharge le nouveau zip depuis `about:debugging`.
 
 ## 🆕 Nouveautés
+- **1.1.0** : case « Cacher au-dessus de la moyenne » et compteur « prix connu pour N carte(s) » dans la barre du Marché.
 - **1.0.0** : première version.
 
 ## 🛠 Pour les développeurs

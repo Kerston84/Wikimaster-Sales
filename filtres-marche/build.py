@@ -11,7 +11,7 @@ ROOT = Path(__file__).parent
 SRC = ROOT / 'src'
 DIST = ROOT / 'dist'
 SLUG = 'wikimasters-filtres-marche'
-VERSION = '1.0.0'
+VERSION = '1.0.1'
 
 base = {
     'manifest_version': 3,

@@ -143,7 +143,9 @@
       const hideMine = settings.hideMine && me && !allMine && t.seller && t.seller.toLowerCase() === me;
       const hideMax = settings.max && t.bid != null && t.bid > settings.max;
       if (hideMine || hideMax) hidden++;
-      setStyle(t.wrap, 'display', hideMine || hideMax ? 'none' : '');
+      // on ne remet « display » que sur nos propres masquages (Bonnes affaires peut aussi cacher des cartes)
+      if (hideMine || hideMax) { if (t.wrap.style.display !== 'none') { t.wrap.style.display = 'none'; t.wrap.dataset.wmfHidden = '1'; } }
+      else if (t.wrap.dataset.wmfHidden) { delete t.wrap.dataset.wmfHidden; t.wrap.style.display = ''; }
     }
     // on ne réécrit pas un champ pendant que tu tapes dedans
     const mineBox = box.querySelector('.wmf-mine'); if (mineBox.checked !== !!settings.hideMine) mineBox.checked = !!settings.hideMine;
