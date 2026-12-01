@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>WikiMasters Filtres du marché — Réglages</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #18181b; color: #eee; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.5; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; margin-top: 28px; }
+  .box { background: #27272a; border-radius: 12px; padding: 16px 18px; }
+  label { display: block; margin: 8px 0; cursor: pointer; }
+  input[type=number], input[type=text] { padding: 4px 8px; border-radius: 6px; border: 1px solid #3f3f46; background: #09090b; color: #eee; font: inherit; }
+  button { margin: 10px 8px 0 0; padding: 9px 14px; border-radius: 8px; border: 0; background: #16a34a; color: #fff; font-size: 14px; cursor: pointer; }
+  button.grey { background: #3f3f46; }
+  button.red { background: #991b1b; }
+  .dim { color: #a1a1aa; font-size: 13px; }
+  #status { color: #4ade80; margin-left: 6px; }
+  .warn { background: #451a03; border: 1px solid #f59e0b; margin-bottom: 16px; }
+</style>
+</head>
+<body>
+  <h1>🔎 WikiMasters Filtres du marché — Réglages</h1>
+  <div id="perm" class="box warn" style="display:none">
+    <b>⚠ Il faut autoriser l'extension à accéder à WikiMasters.</b>
+    <p class="dim" style="color:#fde68a">Firefox demande cette autorisation à part : sans elle, l'extension ne peut pas lire les pages du jeu.</p>
+    <button id="perm-btn">Autoriser l'accès au site</button>
+  </div>
+  <p class="dim">Extension non officielle, non affiliée à WikiMasters. Elle lit seulement les pages que tu ouvres et change l'affichage chez toi : aucun clic automatique, aucune requête aux serveurs du jeu, aucune action sur ton compte. Créée par Le Vagicien.</p>
+  <h2>Filtres</h2>
+  <div class="box">
+    <label><input type="checkbox" id="hideMine"> Cacher mes ventes sur le Marché</label>
+    <label>Mon pseudo (tel qu'il apparaît dans « Vendu par … ») : <input type="text" id="me"></label>
+    <label>Prix max : <input type="number" id="max" min="0" placeholder="aucun"> wikibidous <span class="dim">(vide = pas de limite)</span></label>
+    <p class="dim">Les mêmes réglages sont dans la barre au-dessus des cartes du Marché. Les cartes sont cachées chez toi seulement.</p>
+  </div>
+  <p><span id="status"></span></p>
+  <script src="options.js"></script>
+</body>
+</html>

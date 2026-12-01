@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>WikiMasters Bonnes affaires — Réglages</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #18181b; color: #eee; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.5; }
+  h1 { font-size: 22px; }
+  h2 { font-size: 16px; margin-top: 28px; }
+  .box { background: #27272a; border-radius: 12px; padding: 16px 18px; }
+  label { display: block; margin: 8px 0; cursor: pointer; }
+  input[type=number], input[type=text] { padding: 4px 8px; border-radius: 6px; border: 1px solid #3f3f46; background: #09090b; color: #eee; font: inherit; }
+  button { margin: 10px 8px 0 0; padding: 9px 14px; border-radius: 8px; border: 0; background: #16a34a; color: #fff; font-size: 14px; cursor: pointer; }
+  button.grey { background: #3f3f46; }
+  button.red { background: #991b1b; }
+  .dim { color: #a1a1aa; font-size: 13px; }
+  #status { color: #4ade80; margin-left: 6px; }
+  .warn { background: #451a03; border: 1px solid #f59e0b; margin-bottom: 16px; }
+</style>
+</head>
+<body>
+  <h1>🏷 WikiMasters Bonnes affaires — Réglages</h1>
+  <div id="perm" class="box warn" style="display:none">
+    <b>⚠ Il faut autoriser l'extension à accéder à WikiMasters.</b>
+    <p class="dim" style="color:#fde68a">Firefox demande cette autorisation à part : sans elle, l'extension ne peut pas lire les pages du jeu.</p>
+    <button id="perm-btn">Autoriser l'accès au site</button>
+  </div>
+  <p class="dim">Extension non officielle, non affiliée à WikiMasters. Elle lit seulement les pages que tu ouvres et change l'affichage chez toi : aucun clic automatique, aucune requête aux serveurs du jeu, aucune action sur ton compte. Créée par Le Vagicien.</p>
+  <h2>Prix relevés</h2>
+  <div class="box">
+    <p id="stats" class="dim"></p>
+    <p class="dim">Pour relever le prix d'une carte : Collection (ou Toutes les cartes) → clique sur la carte → onglet <b>« Marché »</b>. Le prix moyen de la semaine pour cette rareté est retenu. Sur le Marché, la carte reçoit alors une étiquette « moy. 120 W » : <span style="color:#86efac">verte ✓</span> si la mise est au moins 20 % sous la moyenne, grise si elle est proche, <span style="color:#fca5a5">rouge</span> si elle est plus de 20 % au-dessus.</p>
+  </div>
+  <h2>Sauvegarde</h2>
+  <div class="box">
+    <p class="dim">Tu peux importer une sauvegarde de cette extension, ou une sauvegarde de <b>WikiMasters Vente</b> (réglages de Vente → Exporter) pour récupérer d'un coup les prix qu'elle a déjà relevés.</p>
+    <button id="export" class="grey">Exporter</button>
+    <button id="import" class="grey">Importer…</button>
+    <input type="file" id="file" accept=".json,application/json" style="display:none">
+    <button id="reset" class="red">Tout effacer</button>
+  </div>
+  <p><span id="status"></span></p>
+  <script src="options.js"></script>
+</body>
+</html>
